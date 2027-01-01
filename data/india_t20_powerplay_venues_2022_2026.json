@@ -1,0 +1,90 @@
+{
+  "dataset_id": "india_t20_powerplay_venues_2022_2026",
+  "cluster_id": "IN-Cluster-1",
+  "region": "India",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 8,
+  "records": [
+    {
+      "venue": "Wankhede Stadium",
+      "city": "Mumbai",
+      "matches_sampled": 42,
+      "avg_pp_runs": 54.8,
+      "avg_pp_wickets": 1.52,
+      "boundary_pct_pp": 64.2,
+      "pace_share_pct": 78.5,
+      "soil_type": "Red Soil"
+    },
+    {
+      "venue": "M. Chinnaswamy Stadium",
+      "city": "Bengaluru",
+      "matches_sampled": 38,
+      "avg_pp_runs": 56.4,
+      "avg_pp_wickets": 1.61,
+      "boundary_pct_pp": 66.8,
+      "pace_share_pct": 74.0,
+      "soil_type": "Hybrid Clay"
+    },
+    {
+      "venue": "Eden Gardens",
+      "city": "Kolkata",
+      "matches_sampled": 40,
+      "avg_pp_runs": 53.1,
+      "avg_pp_wickets": 1.48,
+      "boundary_pct_pp": 62.5,
+      "pace_share_pct": 76.2,
+      "soil_type": "Black Loam"
+    },
+    {
+      "venue": "MA Chidambaram Stadium",
+      "city": "Chennai",
+      "matches_sampled": 36,
+      "avg_pp_runs": 46.2,
+      "avg_pp_wickets": 1.68,
+      "boundary_pct_pp": 54.9,
+      "pace_share_pct": 61.4,
+      "soil_type": "Red-Black Clay"
+    },
+    {
+      "venue": "Narendra Modi Stadium",
+      "city": "Ahmedabad",
+      "matches_sampled": 44,
+      "avg_pp_runs": 51.9,
+      "avg_pp_wickets": 1.44,
+      "boundary_pct_pp": 60.1,
+      "pace_share_pct": 79.1,
+      "soil_type": "Red & Black Mixed"
+    },
+    {
+      "venue": "Arun Jaitley Stadium",
+      "city": "New Delhi",
+      "matches_sampled": 34,
+      "avg_pp_runs": 53.7,
+      "avg_pp_wickets": 1.58,
+      "boundary_pct_pp": 63.4,
+      "pace_share_pct": 71.8,
+      "soil_type": "Black Soil"
+    },
+    {
+      "venue": "Rajiv Gandhi Intl Stadium",
+      "city": "Hyderabad",
+      "matches_sampled": 35,
+      "avg_pp_runs": 52.6,
+      "avg_pp_wickets": 1.41,
+      "boundary_pct_pp": 61.7,
+      "pace_share_pct": 73.5,
+      "soil_type": "Flat Black Clay"
+    },
+    {
+      "venue": "Sawai Mansingh Stadium",
+      "city": "Jaipur",
+      "matches_sampled": 31,
+      "avg_pp_runs": 49.4,
+      "avg_pp_wickets": 1.39,
+      "boundary_pct_pp": 57.8,
+      "pace_share_pct": 72.1,
+      "soil_type": "Hard Sandy Loam"
+    }
+  ]
+}
