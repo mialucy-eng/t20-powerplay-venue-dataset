@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mialucy-eng.github.io/t20-powerplay-venue-dataset/sitemap.xml
